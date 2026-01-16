@@ -23,6 +23,7 @@ const FeatureSection = () => {
         }}>View All<ArrowRight className='group-hover:translate-x-0.5 transition w-4.5 h-4.5' />
         </button>
       </div>
+      
 
       <div className='flex flex-wrap max-sm:justify-center gap-8 mt-8'>
         {dummyShowsData.slice(0, 4).map((show) => (
